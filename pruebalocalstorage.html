@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="css/estilos.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initialscale=1.0">
+        <meta name="description" content="Página Web de Una Tienda de Navidad">
+        <meta name="keywords" content="Navidad, HTML5, CSS, Luces">
+        <meta name="author" content="Méndez Salazar Citlalli Alejandra">
+        <title>Navidad Mágica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    </head>
+    <body>
+        <nav>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <img src="/img/logo2.png" alt="Logo" width="45" height="45" class="logo">
+                <a class="navbar-brand" href="#" style="color: green;">Navidad Mágica</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    <a class="nav-link" href="productos.html">Productos</a>
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </div>
+                </div>
+            </div>
+            </nav>
+        </nav>
+        <header>
+            <img src="img/logo.png" alt="logo" width="100px">
+            <h1 style="color: white; font-size: 80px; margin-bottom: 0px;">Navidad</h1>
+            <h3 style="color: white; font-size: 60px; margin-top: -30px;">Mágica</h3>
+        </header>
+
+        <div class="d-flex">
+    <div style="width: 85%;">
+        
+        <section>
+            <form id="formContacto" style="width: 50%; margin: 50px; font-style: oblique;" >
+                
+                <div class="mb-3">
+                <label for="inputNombre" class="form-label"><b>Nombre Completo</b></label>
+                <input type="text" class="form-control" id="inputNombre" placeholder=" ... ">
+                </div>
+
+                <div class="mb-3">
+                <label for="inputCorreo" class="form-label"><b>Correo Electrónico</b></label>
+                <input type="email" class="form-control" id="inputCorreo" placeholder="name@example.com">
+                </div>
+
+                <div class="mb-3">
+                <label for="inputTelefono" class="form-label"><b>Télefono</b></label>
+                <input type="number" class="form-control" id="inputTelefono" placeholder=" ... ">
+                </div>
+
+                <div class="mb-3">
+                <label for="inputAsunto" class="form-label"><b>Asunto</b></label>
+                <input type="text" class="form-control" id="inputAsunto" placeholder=" ... ">
+                </div>
+
+                <div class="mb-3">
+                <label for="textareaMensaje" class="form-label"><b>Mensaje</b></label>
+                <textarea class="form-control" id="textareaMensaje" rows="3"></textarea>
+                </div>
+
+                <button type="submit" id="btnGuardarContacto" class="btn btn-success" style="--bs-btn-padding-y: .3rem; --bs-btn-padding-x: 2rem; --bs-btn-font-size: 1.5rem;">Guardar y Enviar</button>
+            </form>
+
+            <div id="contenedorDatos" class="contenedor" style="max-width: 50%; margin: 50px; padding: 20px; border: 1px solid #ccc; border-radius: 5px;">
+                <h3>Último Contacto</h3>
+                <div id="datosContacto"></div>
+                <button id="btnBorrarTodo" class="btn btn-danger delete mt-3" style="width: 100%;">Borrar Contacto Guardado</button>
+            </div>
+        </section>
+        
+        
+
+    </div> 
+    <aside style="width: 15%; padding-left: 20px; padding-top: 20px;">
+                <div>
+                    <p style="font-size: 20px; color: brown;"><b><i>TIPS para tus Luces Navideñas</i></b></p>
+                    <ul>
+                       <li>Uso Correcto: Verifica si son para interior o exterior.</li>
+                        <li>Antes de Usar: Inspecciona cables y bombillas dañadas.</li>
+                        <li>Almacenamiento: Enróllalas con cuidado en cartón para evitar enredos.</li>
+                        <li>Seguridad: Desconecta siempre antes de manipularlas.</li>
+                        <li>Límites: No sobrecargues tomas eléctricas.</li>
+                    </ul>
+                </div>
+                
+                <div style="margin: 20px 0;">
+                    <img src="img/corona.png" alt="" class="w-100 mb-2">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <p style="font-size: 20px; color: brown;"><b><i>Producto de la Semana</i></b></p>
+                    <img src="img/pino.png" alt="" class="w-100" style="box-shadow: 0 0 5px brown ;">
+                </div>
+                
+                <div>
+                    <p style="font-size: 25px; color: brown;"><b>Decoración Recomendada</b></p>
+                    <img src="img/esferasrosa.jpg" alt="" class="w-100" style="box-shadow: 0 0 5px brown ;">
+                </div>
+            </aside>
+    </div>
+        <footer>
+            <p>Redes Sociales</p>
+            <p>
+                <img src="img/facebook.png" alt="" width="25px">
+                <u>Navidad Mágica MX</u>
+                <img src="img/insta.png" alt="" width="25px">
+                <u>@NavidadMagicaMX</u>
+                <img src="img/tiktok.png" alt="" width="25px">
+                <u>@NavidadMagica</u>
+            </p>
+            <p>© 2025 Navidad Mágica – Creado por Méndez Citlalli</p>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+        const CLAVE_CONTACTO = "ultimo_contacto";
+
+        function mostrarContacto() {
+            const datosContactoDiv = document.getElementById("datosContacto");
+            const contactoJSON = localStorage.getItem(CLAVE_CONTACTO); 
+
+            datosContactoDiv.innerHTML = "";
+
+            if (!contactoJSON) {
+                datosContactoDiv.innerHTML = "<p>No hay un contacto guardado.</p>";
+                
+                document.getElementById('formContacto').reset();
+                return;
+            }
+
+            const contacto = JSON.parse(contactoJSON);
+
+            datosContactoDiv.innerHTML = `
+                <div class="producto">
+                    <p><strong>Nombre:</strong> ${contacto.nombre}</p>
+                    <p><strong>Correo:</strong> ${contacto.correo}</p>
+                    <p><strong>Teléfono:</strong> ${contacto.telefono}</p>
+                    <p><strong>Asunto:</strong> ${contacto.asunto}</p>
+                    <p><strong>Mensaje (extracto):</strong> ${contacto.mensaje.substring(0, 100)}...</p>
+                </div>
+            `;
+
+            document.getElementById('inputNombre').value = contacto.nombre || '';
+            document.getElementById('inputCorreo').value = contacto.correo || '';
+            document.getElementById('inputTelefono').value = contacto.telefono || '';
+            document.getElementById('inputAsunto').value = contacto.asunto || '';
+            document.getElementById('textareaMensaje').value = contacto.mensaje || '';
+        }
+
+        document.getElementById("formContacto").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const nombre = document.getElementById("inputNombre").value.trim();
+            const correo = document.getElementById("inputCorreo").value.trim();
+            const telefono = document.getElementById("inputTelefono").value.trim();
+            const asunto = document.getElementById("inputAsunto").value.trim();
+            const mensaje = document.getElementById("textareaMensaje").value.trim();
+
+            if (nombre === "" || correo === "") {
+                alert("Por favor, completa al menos el nombre y el correo.");
+                return;
+            }
+
+            const nuevoContacto = { nombre, correo, telefono, asunto, mensaje };
+
+            localStorage.setItem(CLAVE_CONTACTO, JSON.stringify(nuevoContacto)); 
+
+            alert("Contacto guardado localmente. ¡Recarga la página para verificar la persistencia!");
+            
+            mostrarContacto();
+        });
+
+
+        document.getElementById("btnBorrarTodo").addEventListener("click", function() {
+            if (confirm("¿Seguro que deseas borrar el contacto?")) {
+                localStorage.removeItem(CLAVE_CONTACTO); 
+                
+                
+                mostrarContacto(); 
+            }
+        });
+        
+        document.addEventListener('DOMContentLoaded', mostrarContacto);
+    </script>
+    </body>
+</html>

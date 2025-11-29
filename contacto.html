@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="css/estilos.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initialscale=1.0">
+        <meta name="description" content="Página Web de Una Tienda de Navidad">
+        <meta name="keywords" content="Navidad, HTML5, CSS, Luces">
+        <meta name="author" content="Méndez Salazar Citlalli Alejandra">
+        <title>Navidad Mágica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    </head>
+    <body>
+        <nav>
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <img src="/img/logo2.png" alt="Logo" width="45" height="45" class="logo">
+                <a class="navbar-brand" href="#" style="color: green;">Navidad Mágica</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    <a class="nav-link" href="productos.html">Productos</a>
+                    <a class="nav-link" href="contacto.html">Contacto</a>
+                </div>
+                </div>
+            </div>
+            </nav>
+        </nav>
+        <header>
+            <img src="img/logo.png" alt="logo" width="100px">
+            <h1 style="color: white; font-size: 80px; margin-bottom: 0px;">Navidad</h1>
+            <h3 style="color: white; font-size: 60px; margin-top: -30px;">Mágica</h3>
+        </header>
+
+        <div class="d-flex">
+            <div style="width: 85%;">
+                
+                <section>
+                    <form id="formContacto" style="width: 50%; margin: 50px; font-style: oblique;" >
+                        
+                        <div class="mb-3">
+                        <label for="inputNombre" class="form-label"><b>Nombre Completo</b></label>
+                        <input type="text" class="form-control" id="inputNombre" placeholder=" ... ">
+                        </div>
+
+                        <div class="mb-3">
+                        <label for="inputCorreo" class="form-label"><b>Correo Electrónico</b></label>
+                        <input type="email" class="form-control" id="inputCorreo" placeholder="name@example.com">
+                        </div>
+
+                        <div class="mb-3">
+                        <label for="inputTelefono" class="form-label"><b>Télefono</b></label>
+                        <input type="number" class="form-control" id="inputTelefono" placeholder=" ... ">
+                        </div>
+
+                        <div class="mb-3">
+                        <label for="inputAsunto" class="form-label"><b>Asunto</b></label>
+                        <input type="text" class="form-control" id="inputAsunto" placeholder=" ... ">
+                        </div>
+
+                        <div class="mb-3">
+                        <label for="textareaMensaje" class="form-label"><b>Mensaje</b></label>
+                        <textarea class="form-control" id="textareaMensaje" rows="3"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-success" style="--bs-btn-padding-y: .3rem; --bs-btn-padding-x: 2rem; --bs-btn-font-size: 1.5rem;">Enviar Mensaje</button>
+                    </form>
+                </section>
+                
+            </div> 
+            <aside style="width: 15%; padding-left: 20px; padding-top: 20px;">
+                <div>
+                    <p style="font-size: 20px; color: brown;"><b><i>Horario de Atención</i></b></p>
+                    <p><b>Lunes a Viernes</b> 9:00am a 5:00pm</p>
+                    <p><b>Sábado</b> 12:00pm a 4:00pm</p>
+                </div>
+                
+                <div style="margin: 20px 0;">
+                    <img src="img/corona.png" alt="" class="w-100 mb-2">
+                </div>
+                
+                <div style="margin-bottom: 20px;">
+                    <p style="font-size: 20px; color: brown;"><b><i>Direccón</i></b></p>
+                    <p>Avenida del Muérdago Nevada, #1225 Colonia Estrellita de Belén Ciudad de la Alegría, CP 99001 País de los Sueños</p>
+                </div>
+                
+                <div class="whats">
+                    <img src="img/WhatsApp.png" alt="" class="w-50 mb-2" >
+                </div>
+            </aside>
+            
+        </div>
+        <footer>
+            <p>Redes Sociales</p>
+            <p>
+                <img src="img/facebook.png" alt="" width="25px">
+                <u>Navidad Mágica MX</u>
+                <img src="img/insta.png" alt="" width="25px">
+                <u>@NavidadMagicaMX</u>
+                <img src="img/tiktok.png" alt="" width="25px">
+                <u>@NavidadMagica</u>
+            </p>
+            <p>© 2025 Navidad Mágica – Creado por Méndez Citlalli</p>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script>
+
+        function guardarDatosFormulario() {
+
+            const nombre = document.getElementById('inputNombre').value.trim();
+            const correo = document.getElementById('inputCorreo').value.trim();
+            const telefono = document.getElementById('inputTelefono').value.trim();
+            const asunto = document.getElementById('inputAsunto').value.trim();
+            const mensaje = document.getElementById('textareaMensaje').value.trim();
+
+            localStorage.setItem('contacto_nombre', nombre);
+            localStorage.setItem('contacto_correo', correo);
+            localStorage.setItem('contacto_telefono', telefono);
+            localStorage.setItem('contacto_asunto', asunto);
+        }
+
+
+        function cargarDatosFormulario() {
+
+            const nombreGuardado = localStorage.getItem('contacto_nombre');
+            const correoGuardado = localStorage.getItem('contacto_correo');
+            const telefonoGuardado = localStorage.getItem('contacto_telefono');
+            const asuntoGuardado = localStorage.getItem('contacto_asunto');
+
+            if (nombreGuardado) {
+                document.getElementById('inputNombre').value = nombreGuardado;
+            }
+            if (correoGuardado) {
+                document.getElementById('inputCorreo').value = correoGuardado;
+            }
+            if (telefonoGuardado) {
+                document.getElementById('inputTelefono').value = telefonoGuardado;
+            }
+            if (asuntoGuardado) {
+                document.getElementById('inputAsunto').value = asuntoGuardado;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+
+            cargarDatosFormulario();
+
+            const form = document.getElementById('formContacto');
+            form.addEventListener('input', guardarDatosFormulario);
+
+            form.addEventListener('submit', function(e) {
+                // e.preventDefault(); // Descomentar esto si quieres prevenir el envío de la página para hacer una prueba
+                alert('Formulario Enviado. ¡Datos guardados localmente para tu próxima visita!');
+                
+            });
+        });
+    </script>
+    </body>
+</html>
